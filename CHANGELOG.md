@@ -5,6 +5,24 @@ All notable changes to the Sufiya Hameedia Trust website will be documented in t
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.4.0] - 2026-12-18
+
+### Added
+- **Annual School Trip 2026 (`gallery.html`)** — new photo section with 8 selected trip photos.
+- **Trip highlights video (`videos/school-trip-2026-highlights.mp4`)** — a single ~54 s video combining trip photos and short clips, with the original audio removed and an original background music track.
+- **Homepage highlight card (`index.html`)** — trip photo added to the gallery highlights.
+
+### Changed
+- Removed 3 redundant Eid Milad-un-Nabi videos (Naat Recitation, Celebrations & Flag Waving, Event Highlights & Gatherings); the Student Naat Recitation video remains.
+- Merged the Eid Milad-un-Nabi and National Festivals sections into one "Festivals & Campus Life" section, keeping 3 Eid Milad photos for a balanced gallery; removed the "Faculty Address" photo.
+- Removed the duplicate "School Infrastructure" gallery card (same photo as "Classroom Environment").
+
+### Privacy
+- Children's faces are now blurred across all site photos and videos: trip media, Eid Milad-un-Nabi photos and video, Independence Day and classroom photos. Teachers are left unblurred.
+- The trip venue name is not published.
+- Image and video metadata (EXIF/GPS) is stripped.
+- Trip photos showing students in the swimming pool and a vehicle with a visible number plate were excluded. AI-generated trip posters with unverified details were not published.
+
 ## [2.3.0] - 2026-08-31
 
 ### Added
