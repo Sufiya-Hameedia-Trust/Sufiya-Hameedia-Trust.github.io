@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#f8f2de" opacity=".19"/>
+    </pattern>
+  </defs>
+  <path fill="#527e76" d="M0 0h720v400H0z"/>
+  <path fill="#436d65" d="M0 313C149 295 251 354 384 342s209-70 336-55v113H0z"/>
+  <path fill="url(#grid)" d="M0 0h720v400H0z"/>
+  <circle cx="385" cy="183" r="127" fill="#e2bb79"/>
+  <circle cx="385" cy="183" r="112" fill="none" stroke="#fff4cc" stroke-width="2" opacity=".65"/>
+  <path d="M148 128v18m-9-9h18m435 93v18m-9-9h18M531 96v14m-7-7h14" fill="none" stroke="#f5db9d" stroke-width="2" stroke-linecap="round"/>
+  <path d="M112 175a20 20 0 1 0 24 29 22 22 0 0 1-24-29z" fill="#f5db9d"/>
+  <circle cx="618" cy="205" r="4" fill="#fff4cc"/>
+  <ellipse cx="362" cy="290" rx="173" ry="15" fill="#1e3d3b" opacity=".23"/>
+  <g transform="rotate(-8 293 200)">
+    <rect x="223" y="116" width="145" height="167" rx="8" fill="#264943" opacity=".23" transform="translate(8 7)"/>
+    <rect x="223" y="116" width="145" height="167" rx="8" fill="#fff7df"/>
+    <path d="M231 116h129q8 0 8 8v29H223v-29q0-8 8-8z" fill="#366e62"/>
+    <path d="M237 187h117m-117 26h117m-117 26h117" stroke="#c6d9cd" stroke-width="2"/>
+    <g font-family="system-ui, sans-serif" fill="#284a44">
+      <text x="237" y="141" font-size="16" font-weight="700" fill="#fff7df">Shopping list</text>
+      <g font-size="15" font-weight="500">
+        <text x="237" y="178">Rice</text>
+        <text x="237" y="204">Lentils</text>
+        <text x="237" y="230">Tomatoes</text>
+        <text x="352" y="178" text-anchor="end">60</text>
+        <text x="352" y="204" text-anchor="end">30</text>
+        <text x="352" y="230" text-anchor="end">20</text>
+      </g>
+      <text x="237" y="262" font-size="16" font-weight="700">Total</text>
+    </g>
+    <path d="M309 263h43" stroke="#ba6650" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(10 464 204)">
+    <rect x="413" y="128" width="101" height="152" rx="13" fill="#264943" opacity=".25" transform="translate(7 5)"/>
+    <rect x="413" y="128" width="101" height="152" rx="13" fill="#284f4d"/>
+    <rect x="424" y="141" width="79" height="38" rx="5" fill="#c6dbbe"/>
+    <text x="492" y="168" text-anchor="end" font-family="monospace" font-size="23" font-weight="700" fill="#284a44">110</text>
+    <path d="M426 194h16m13 0h16m13 0h16m-74 17h16m13 0h16m13 0h16m-74 17h16m13 0h16m13 0h16m-74 17h16m13 0h16" stroke="#e3dbbf" stroke-width="9" stroke-linecap="round"/>
+    <path d="M484 245h16" stroke="#dc906f" stroke-width="9" stroke-linecap="round"/>
+    <path d="M424 266h79" stroke="#527e76" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(-16 44)">
+  <path d="m0 339 195-91 22 34-109 118H0z" fill="#355b57"/>
+  <path d="m196 259 32-25 22-6 17 2q7 1 7 6t-7 5l-21 3-12 10 10-1q8-1 9 5t-7 8l-17 3-20 13z" fill="#dba687"/>
+  <path d="m179 253 19-9 20 32-17 17z" fill="#f3d996"/>
+  </g>
+  <path d="m720 345-160-91-30 30 96 116h94z" fill="#ae604a"/>
+  <path d="m550 262-28-20-29-13q-7-3-10 1t4 10l21 14-14-3q-8-2-9 4t7 9l21 8 21 13z" fill="#986047"/>
+  <path d="m549 256 25 15-25 29-19-22z" fill="#f3d996"/>
+</svg>
